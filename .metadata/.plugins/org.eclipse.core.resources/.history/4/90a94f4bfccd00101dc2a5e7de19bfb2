@@ -1,0 +1,11 @@
+package Multithreading;
+public class main {
+     public static void main(String args[]) {
+    	 //System.out.println(thread.currentThread().getName());
+    	 MultithreadingLearning runnableObj=new MultithreadingLearning();
+    	 Thread thread= new Thread(runnableObj);
+    	 thread.start();
+    	 System.out.println(thread.currentThread().getName());
+    	 //thread.run();
+     }
+}

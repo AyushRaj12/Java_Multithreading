@@ -1,0 +1,8 @@
+import Multithreading.MultithreadingLearning;
+
+public class main {
+     public static void main(String args[]) {
+    	 MultithreadingLearning thread=new MultithreadingLearning();
+    	 thread.run();
+     }
+}

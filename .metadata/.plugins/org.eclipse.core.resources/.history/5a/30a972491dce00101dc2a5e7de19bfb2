@@ -1,0 +1,12 @@
+package multithreadMethods;
+
+public class incrementProblem {
+	int counter=0;
+   public void increment() {
+	   counter++;
+   }
+   
+   public int get() {
+	   return counter;
+   }
+}

@@ -1,0 +1,5 @@
+package multithreadMethods;
+
+public class SharedResources {
+
+}

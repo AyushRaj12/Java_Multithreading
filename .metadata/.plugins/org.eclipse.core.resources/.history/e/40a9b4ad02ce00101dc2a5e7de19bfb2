@@ -1,0 +1,14 @@
+package Multithreading;
+public class main {
+     public static void main(String args[]) {
+    	 //System.out.println(thread.currentThread().getName());
+    	 MultithreadingRunnableInterface runnableObj=new MultithreadingRunnableInterface();
+    	 Thread thread= new Thread(runnableObj);
+    	 thread.start();
+    	 System.out.println(thread.currentThread().getName());
+    	 //thread.run();
+    	 
+    	 MultithreadingextendThread thread2=new MultithreadingextendThread();
+    	 thread2.start();
+     }
+}
